@@ -17,5 +17,4 @@ blaze/ - custom
 creeper/ - custom
 experience/ - prism
 fishing/ - TODO find (timedeo)
-iron_golem/ - critical 16x
 snow_golem/ - custom

@@ -1,1 +1,26 @@
-TODO
+arrow - TODO
+bow - nebula 16x (edited)
+buckets - prism (edited?)
+fishing rod & variants - prism (edited)
+flint and steel - TODO find / custom
+lead - TODO what was the original
+shears - custom TODO CHANGE
+
+chainmail armor - vanilla
+leather armor - TODO find
+netherite armor - vanilla TODO custom maybe
+other armor - prism
+
+beetroot seeds - vanilla TODO confirm
+carrot - vanilla
+
+amethyst shard - hypixel (crystalized moonlight)
+blaze rod - TODO find
+
+
+comparator - TODO find
+repeater - TODO find
+dyes - vanilla (edited)
+horse armor - prism
+
+<else> - custom

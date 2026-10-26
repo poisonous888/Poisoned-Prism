@@ -1,5 +1,5 @@
-item.drill - furfsky
-item.handheld - minecraft
-item.sword_32x - hypixel
-item.<else> - custom
+item/handheld - minecraft
+item/generated - minecraft
+item/sword_32x - hypixel
+item/drill - furfsky TODO maybe redo
 <else> - custom

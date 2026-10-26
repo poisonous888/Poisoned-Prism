@@ -1,2 +1,7 @@
 ctm glass - custom
+ctm bookshelf - chisel (edited)
+ctm gold - chisel (edited)
+ctm diamond - chisel TODO redo
+TODO ctm em reds? coal? iron
+
 sky - TODO find

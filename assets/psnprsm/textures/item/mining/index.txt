@@ -2,4 +2,4 @@ ancient_chisel - terraria
 all drills - furfsky (edited)
 all plates - hypixel
 
-TODO finish todo
+TODO finish mining
