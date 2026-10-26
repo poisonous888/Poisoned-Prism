@@ -1,2 +1,2 @@
 wand - TODO find
-halberd - TODO in progress
+halberd - custom

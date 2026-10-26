@@ -1,1 +1,7 @@
-{"parent":"psnprsm:item/handheld","textures":{"layer0":"psnprsm:item/combat/slayer/zombie/falchion/revenant"}}
+{
+    "parent":"item/handheld",
+    "textures":{
+        "layer0":"psnprsm:item/sword/hilt/wide",
+        "layer1":"psnprsm:item/sword/wide/white"
+    }
+}

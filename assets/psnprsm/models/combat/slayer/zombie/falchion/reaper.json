@@ -1,1 +1,8 @@
-{"parent":"psnprsm:item/sword_32x","textures":{"layer0":"psnprsm:item/combat/slayer/zombie/falchion/reaper_in_hand"}}
+{
+    "parent":"item/handheld",
+    "textures":{
+        "layer0":"psnprsm:item/sword/hilt/wide",
+        "layer1":"psnprsm:item/sword/wide/white",
+        "layer2":"psnprsm:item/sword/wide_top/blue"
+    }
+}
