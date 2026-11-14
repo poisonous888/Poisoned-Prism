@@ -1,6 +1,7 @@
-stone, cobblestone, smooth stone, all stone bricks - snowfault
+stone, cobblestone, smooth stone, all stone bricks, pistons, furnace, dispenser, dropper - snowfault
 all granite diorite andesite - snowfault
 all wool - snowfault
+netherrack - snowfault
 water - snowfault
 lava - custom TODO maybe redo
 tnt - prism

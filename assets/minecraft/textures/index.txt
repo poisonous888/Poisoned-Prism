@@ -6,11 +6,10 @@ font/ - critical 16x
 gui/container/inventory - custom
 gui/container/<else> - vanilla (edited)
 gui/title/ - textcraft
-gui/sprites/hud/experience bar & jump bar - TODO find most likely prism
+gui/sprites/hud/experience bar & jump bar - TODO find most likely prism or timedeo
 gui/sprites/hud/hotbar - TODO find ik where it is
 gui/sprites/hud/<else> - custom
 gui/sprites/tooltip/ - hypixel
-gui/sprites/transferable_list - TODO custom
 gui/sprites/widget/ - prism TODO custom
 
 

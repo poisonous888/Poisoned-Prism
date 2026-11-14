@@ -6,8 +6,8 @@ import kotlin.system.exitProcess
 start()
 fun start(){
     val dur=File(System.getProperty("user.dir"))
-    val oxy:String=dur.subdir("oxypng").listFiles()?.get(0)?.path?:{
-        IO.println("Couldn't find oxypng zip")
+    val oxy:String=dur.subdir("oxipng").listFiles()?.get(0)?.path?:{
+        println("Couldn't find oxipng executable")
         exitProcess(1)
     }.toString()
     val toCheck=dur.subdir("assets").path
