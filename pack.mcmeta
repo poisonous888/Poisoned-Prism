@@ -1,9 +1,9 @@
 {
-	"pack":{
-		"description": "§cPoisoned §bPrism",
-		"min_format": 65,
-		"max_format": 750
-	},
+    "pack":{
+        "description":"§cPoisoned §bPrism",
+        "min_format":65,
+        "max_format":750
+    },
     "catharsis:pack/v1":{
         "id":"psnprsm",
         "version":"-1"

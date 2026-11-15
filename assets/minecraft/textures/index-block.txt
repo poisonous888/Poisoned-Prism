@@ -1,11 +1,13 @@
 stone, cobblestone, smooth stone, all stone bricks, pistons, furnace, dispenser, dropper - snowfault
+gravel - snowfault
 all granite diorite andesite - snowfault
 all wool - snowfault
 netherrack - snowfault
-water - snowfault
 lava - custom TODO maybe redo
+fire & soul fire - prism
 tnt - prism
 gold block - chisel
+all prismarine - diemants prismarine TODO redo
 diamond block - chisel TODO redo
-emerald block chisel TODO redo
+emerald block - chisel TODO redo
 <else> - custom
