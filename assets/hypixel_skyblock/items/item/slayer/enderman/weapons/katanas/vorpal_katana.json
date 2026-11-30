@@ -7,12 +7,12 @@
                 "threshold":0.001,
                 "model":{
                     "type":"model",
-                    "model":"psnprsm:combat/slayer/enderman/katana/katana_ability_inv"
+                    "model":"psnprsm:combat/slayer/enderman/katana/vorpal_ability"
                 }
             }
         ],
         "fallback":{
-            "type":"model","model":"psnprsm:combat/slayer/enderman/katana/katana_inv"
+            "type":"model","model":"psnprsm:combat/slayer/enderman/katana/vorpal"
         }
     }
 }

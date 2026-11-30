@@ -6,11 +6,11 @@
         "value": "{td_attune_mode:3}",
         "on_false": {
             "type": "model",
-            "model": "psnprsm:combat/slayer/blaze/daggers/spirit"
+            "model": "psnprsm:combat/slayer/blaze/spirit"
         },
         "on_true": {
             "type": "model",
-            "model": "psnprsm:combat/slayer/blaze/daggers/crystal"
+            "model": "psnprsm:combat/slayer/blaze/crystal"
         }
     }
 }

@@ -4,7 +4,7 @@
         "cases":[
             {
                 "model":{
-                    "type":"model","model":"psnprsm:combat/slayer/spider/weapons/sting_inv"
+                    "type":"model","model":"psnprsm:combat/slayer/spider/sting_inv"
                 },
                 "when":["gui","ground","fixed","on_shelf"]
             }
@@ -13,10 +13,10 @@
             "type":"condition","property":"selected",
             "on_true":{
                 "type":"condition","property":"keybind_down","keybind":"key.use",
-                "on_true":{"type":"model","model":"psnprsm:combat/slayer/spider/weapons/sting_blocked"},
-                "on_false":{"type":"model","model":"psnprsm:combat/slayer/spider/weapons/sting"}
+                "on_true":{"type":"model","model":"psnprsm:combat/slayer/spider/sting_blocked"},
+                "on_false":{"type":"model","model":"psnprsm:combat/slayer/spider/sting"}
             },
-            "on_false":{"type":"model","model":"psnprsm:combat/slayer/spider/weapons/sting"}
+            "on_false":{"type":"model","model":"psnprsm:combat/slayer/spider/sting"}
         }
     }
 }

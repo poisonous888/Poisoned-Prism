@@ -6,11 +6,11 @@
         "value": "{td_attune_mode:1}",
         "on_false": {
             "type": "model",
-            "model": "psnprsm:combat/slayer/blaze/daggers/ashen"
+            "model": "psnprsm:combat/slayer/blaze/ashen"
         },
         "on_true": {
             "type": "model",
-            "model": "psnprsm:combat/slayer/blaze/daggers/auric"
+            "model": "psnprsm:combat/slayer/blaze/auric"
         }
     }
 }

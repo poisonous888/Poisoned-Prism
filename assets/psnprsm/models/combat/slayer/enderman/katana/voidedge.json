@@ -1,0 +1,7 @@
+{
+    "parent":"item/handheld",
+    "textures":{
+        "layer0":"psnprsm:item/sword/hilt/none",
+        "layer1":"psnprsm:item/sword/slim/blue"
+    }
+}

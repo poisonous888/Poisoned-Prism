@@ -6,7 +6,7 @@
             {
                 "model":{
                     "type":"model",
-                    "model":"psnprsm:combat/slayer/enderman/katana/katana_inv"
+                    "model":"psnprsm:combat/slayer/enderman/katana/atom_inv"
                 },
                 "when":["gui","ground","fixed","on_shelf"]
             }
@@ -23,11 +23,11 @@
                             "type":"condition","property":"keybind_down","keybind":"key.use",
                             "on_true":{
                                 "type":"model",
-                                "model":"psnprsm:combat/slayer/enderman/katana/katana_ability_blocked"
+                                "model":"psnprsm:combat/slayer/enderman/katana/atom_ability_blocked"
                             },
-                            "on_false":{"type":"model","model":"psnprsm:combat/slayer/enderman/katana/katana_ability"}
+                            "on_false":{"type":"model","model":"psnprsm:combat/slayer/enderman/katana/atom_ability"}
                         },
-                        "on_false":{"type":"model","model":"psnprsm:combat/slayer/enderman/katana/katana_ability"}
+                        "on_false":{"type":"model","model":"psnprsm:combat/slayer/enderman/katana/atom_ability"}
                     }
                 }
             ],
@@ -35,10 +35,10 @@
                 "type":"condition","property":"selected",
                 "on_true":{
                     "type":"condition","property":"keybind_down","keybind":"key.use",
-                    "on_true":{"type":"model","model":"psnprsm:combat/slayer/enderman/katana/katana_blocked"},
-                    "on_false":{"type":"model","model":"psnprsm:combat/slayer/enderman/katana/katana"}
+                    "on_true":{"type":"model","model":"psnprsm:combat/slayer/enderman/katana/atom_blocked"},
+                    "on_false":{"type":"model","model":"psnprsm:combat/slayer/enderman/katana/atom"}
                 },
-                "on_false":{"type":"model","model":"psnprsm:combat/slayer/enderman/katana/katana"}
+                "on_false":{"type":"model","model":"psnprsm:combat/slayer/enderman/katana/atom"}
             }
         }
     }

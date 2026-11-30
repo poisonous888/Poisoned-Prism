@@ -6,7 +6,7 @@
             {
                 "model": {
                     "type": "model",
-                    "model": "psnprsm:combat/slayer/zombie/falchion/halberd"
+                    "model": "psnprsm:combat/slayer/zombie/halberd"
                 },
                 "when": ["thirdperson_righthand","thirdperson_lefthand","none"]
             }
@@ -15,10 +15,10 @@
             "type":"condition","property":"selected",
             "on_true":{
                 "type":"condition","property":"keybind_down","keybind":"key.use",
-                "on_true":{"type":"model","model":"psnprsm:combat/slayer/zombie/falchion/halberd_blocked"},
-                "on_false":{"type":"model","model":"psnprsm:combat/slayer/zombie/falchion/halberd_inv"}
+                "on_true":{"type":"model","model":"psnprsm:combat/slayer/zombie/halberd_blocked"},
+                "on_false":{"type":"model","model":"psnprsm:combat/slayer/zombie/halberd_inv"}
             },
-            "on_false":{"type":"model","model":"psnprsm:combat/slayer/zombie/falchion/halberd_inv"}
+            "on_false":{"type":"model","model":"psnprsm:combat/slayer/zombie/halberd_inv"}
         }
     }
 }
