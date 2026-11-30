@@ -4,7 +4,7 @@
         "cases":[
             {
                 "model":{
-                    "type":"model","model":"psnprsm:combat/slayer/spider/wolf/pooch_inv"
+                    "type":"model","model":"psnprsm:combat/slayer/wolf/pooch_inv"
                 },
                 "when":["gui","ground","fixed","on_shelf"]
             }

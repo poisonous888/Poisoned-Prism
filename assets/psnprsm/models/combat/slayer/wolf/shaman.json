@@ -1,8 +1,1 @@
-{
-    "parent":"item/handheld",
-    "textures":{
-        "layer0":"psnprsm:item/sword/hilt/wide",
-        "layer1":"psnprsm:item/sword/slim/red",
-        "layer2":"psnprsm:item/sword/slim_top/brown"
-    }
-}
+{"parent":"item/handheld","textures":{"layer0":"psnprsm:item/combat/slayer/wolf/shaman"}}
