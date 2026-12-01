@@ -1,0 +1,27 @@
+{
+    "providers":[
+        {
+            "type":"bitmap",
+            "file":"psnprsm:item/misc/font/staff.png",
+            "ascent":7,
+            "height":7,
+            "chars":[""]
+        },
+        {
+            "type":"bitmap",
+            "file":"psnprsm:item/misc/font/guilty.png",
+            "ascent":7,
+            "height":7,
+            "chars":[""],
+            "keys":[["guilty"]]
+        },
+        {
+            "type":"bitmap",
+            "file":"psnprsm:item/misc/font/innocent.png",
+            "ascent":7,
+            "height":7,
+            "chars":[""],
+            "keys":[["innocent"]]
+        }
+    ]
+}
