@@ -1,7 +1,7 @@
 {
     "model":{
         "type":"model",
-        "model":"item/tipped_arrow",
+        "model":"item/potion",
         "tints": [
             {"type": "potion","default": 8606770}
         ]
