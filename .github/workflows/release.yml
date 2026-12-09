@@ -28,6 +28,24 @@ jobs:
             ${{ env.NAME }}-FULL-${{ env.VERSION }}.zip
           archive: false
 
+      - name: create SFX zip
+        run: |
+          rm "pack.png"
+          mv "sfx.png" "pack.png"
+          zip -r ${{ env.NAME }}-SFX-${{ env.VERSION }}.zip . -i pack.png pack.mcmeta assets/minecraft/sounds.json "assets/minecraft/sounds/*" "assets/psnprsm/sounds/*"
+
+      - name: capture SFX zip
+        uses: actions/upload-artifact@v7.0.1
+        with:
+          path: |
+            ${{ env.NAME }}-SFX-${{ env.VERSION }}.zip
+          archive: false
+
+      - name: cull sfx
+        run: |
+          rm "assets/minecraft/sounds"
+          rm "assets/psnprsm/sounds"
+
       - name: create CIT zip
         run: |
           rm "pack.png"
@@ -41,15 +59,15 @@ jobs:
             ${{ env.NAME }}-CIT-${{ env.VERSION }}.zip
           archive: false
 
-      - name: create SFX zip
+      - name: create VANILLA zip
         run: |
           rm "pack.png"
-          mv "sfx.png" "pack.png"
-          zip -r ${{ env.NAME }}-SFX-${{ env.VERSION }}.zip . -i pack.png pack.mcmeta assets/minecraft/sounds.json "assets/minecraft/sounds/*"
+          mv "cube.png" "pack.png"
+          zip -r ${{ env.NAME }}-VANILLA-${{ env.VERSION }}.zip . -i pack.png pack.mcmeta "assets/minecraft/*" assets/psnprsm/models/item/* assets/psnprsm/models/sword/*
 
-      - name: capture SFX zip
+      - name: capture VANILLA zip
         uses: actions/upload-artifact@v7.0.1
         with:
           path: |
-            ${{ env.NAME }}-SFX-${{ env.VERSION }}.zip
+            ${{ env.NAME }}-VANILLA-${{ env.VERSION }}.zip
           archive: false
