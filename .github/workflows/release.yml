@@ -43,8 +43,7 @@ jobs:
 
       - name: cull sfx
         run: |
-          rmdir assets/minecraft/sounds/
-          rmdir assets/psnprsm/sounds/
+          rm -r assets/minecraft/sounds/ assets/psnprsm/sounds/
 
       - name: create CIT zip
         run: |
