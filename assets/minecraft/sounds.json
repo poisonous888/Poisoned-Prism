@@ -1,1 +1,25 @@
-{}
+{
+    "entity.player.big_fall":{"replace":true},
+    "entity.player.small_fall":{"replace":true},
+    "entity.generic.big_fall":{"replace":true},
+    "entity.generic.small_fall":{"replace":true},
+    "entity.enderman.stare":{"replace":true},
+    "entity.enderman.teleport":{
+        "replace":true,
+        "sounds":[
+            "psnprsm:sfx/teleport"
+        ]
+    },
+    "entity.guardian.death":{
+        "replace":true,
+        "sounds":[
+            "psnprsm:sfx/halley_shoot"
+        ]
+    },
+    "entity.iron_golem.attack":{
+        "replace":true,
+        "sounds":[
+            "psnprsm:sfx/exoblade_slash"
+        ]
+    }
+}

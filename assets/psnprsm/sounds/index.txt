@@ -1,0 +1,5 @@
+https://minecraft.wiki/w/Sounds.json
+
+sfx/exoblade_slash - calamity mod exoblade slash
+sfx/halley_shoot - calamity mod halley's inferno use
+sfx/teleport - terraria rod of discord use
