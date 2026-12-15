@@ -1,0 +1,4 @@
+{
+    "mob.wolf_howl1":{"sounds":["mob/wolf/classic/death"]},
+    "mob.wolf_howl2":{"sounds":["mob/wolf/classic/death"]}
+}
