@@ -1,0 +1,12 @@
+{
+    "block.metal.step":{
+        "sounds":[
+            "psnprsm:block/metal/step/1"
+        ]
+    },
+    "block.metal.break":{
+        "sounds":[
+            "psnprsm:block/metal/break/1"
+        ]
+    }
+}
