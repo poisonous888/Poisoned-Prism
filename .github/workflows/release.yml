@@ -43,7 +43,18 @@ jobs:
 
       - name: cull sfx
         run: |
-          rm -r assets/minecraft/sounds/ assets/psnprsm/sounds/
+          rm -r assets/minecraft/sounds/ assets/psnprsm/sounds/ assets/minecraft/sounds.json assets/psnprsm/sounds.json
+
+      - name: create full-nosfx zip
+        run: |
+          zip -r ${{ env.NAME }}-FULL-NOSFX-${{ env.VERSION }}.zip . -i pack.png pack.mcmeta "assets/*"
+
+      - name: capture full-nosfx zip
+        uses: actions/upload-artifact@v7.0.1
+        with:
+          path: |
+            ${{ env.NAME }}-FULL-NOSFX-${{ env.VERSION }}.zip
+          archive: false
 
       - name: create CIT zip
         run: |
